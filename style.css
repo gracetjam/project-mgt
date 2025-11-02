@@ -1,0 +1,435 @@
+body {
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+  background-color: #ffffff;
+  color: #333;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+}
+
+p, li {
+  font-family: "Roboto", sans-serif;
+  line-height: 1.7;
+}
+
+.navbar {
+  background-color: #00695c;
+  transition: all 0.3s ease;
+  --bs-navbar-toggler-icon-bg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='rgba(255,255,255,0.75)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+.navbar-brand {
+  color: white !important;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.nav-link {
+  color: white !important;
+  font-weight: 500;
+  margin-left: 15px;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #b2dfdb !important;
+}
+
+.navbar-toggler {
+  border-color: #b2dfdb;
+}
+
+.hero-section {
+  background: linear-gradient(90deg, #004d40, #26a69a);
+  color: white;
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero-section h1 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+}
+
+.hero-section p {
+  font-size: 1.2rem;
+  font-weight: 300;
+  margin-bottom: 30px;
+}
+
+.hero-subtext {
+  font-size: 1rem;
+  max-width: 720px;
+  margin: 0 auto;
+  color: #d7f5f1;
+}
+
+.hero-section .btn {
+  font-weight: 500;
+  border-radius: 25px;
+  padding: 10px 25px;
+}
+
+section {
+  padding: 80px 0;
+}
+
+.section-title {
+  font-weight: 600;
+  color: #004d40;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+#about ul {
+  list-style-type: disc;
+  padding-left: 20px;
+}
+
+.logo-icon {
+  font-size: 80px;
+  color: #26a69a;
+  margin-top: 20px;
+}
+
+.bg-light-green {
+  background-color: #e0f2f1;
+}
+
+#deliverables {
+  background: linear-gradient(180deg, #ffffff 0%, #f0fbf9 100%);
+}
+
+#deliverables .deliverable-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 12px 26px rgba(0, 77, 64, 0.12);
+  border-top: 4px solid #26a69a;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#deliverables .deliverable-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 32px rgba(0, 77, 64, 0.2);
+}
+
+#stats .stat-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 20px rgba(0, 77, 64, 0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#stats .stat-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 24px rgba(0, 77, 64, 0.18);
+}
+
+#stats .logo-icon {
+  font-size: 48px;
+  color: #26a69a;
+  margin-bottom: 12px;
+}
+
+#services .logo-icon {
+  font-size: 60px;
+  margin-bottom: 20px;
+  transition: transform 0.3s ease;
+}
+
+#services .logo-icon:hover {
+  transform: scale(1.2);
+}
+
+#services h5 {
+  color: #004d40;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+#gantt {
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.table-responsive {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 18px rgba(0, 77, 64, 0.12);
+}
+
+.badge.bg-success-subtle {
+  background-color: #d7f5f1;
+}
+
+.badge.bg-success-subtle.text-success {
+  color: #00695c !important;
+}
+
+.gantt-img {
+  max-width: 90%;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.gantt-img:hover {
+  transform: scale(1.02);
+}
+
+.gantt-highlights ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+
+.gantt-highlights li {
+  margin-bottom: 8px;
+}
+
+#subscribe {
+  background-color: #e0f2f1;
+  text-align: center;
+}
+
+#subscribe form {
+  max-width: 500px;
+  margin: auto;
+}
+
+#subscribe input[type="email"] {
+  border-radius: 25px;
+  padding: 10px 20px;
+  border: 1px solid #26a69a;
+}
+
+#subscribe button {
+  border-radius: 25px;
+  background-color: #26a69a;
+  border: none;
+  color: white;
+  padding: 10px 25px;
+  transition: all 0.3s ease;
+}
+
+#subscribe button:hover {
+  background-color: #004d40;
+}
+
+#msg {
+  display: block;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+/* -----------------------------------------------------------
+   Impact Section
+----------------------------------------------------------- */
+#impact .impact-metric {
+  margin-bottom: 18px;
+}
+
+.impact-bar {
+  background-color: #d7f5f1;
+  border-radius: 999px;
+  overflow: hidden;
+  height: 12px;
+  margin-top: 8px;
+}
+
+.impact-fill {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+}
+
+.fill-energy {
+  width: 0;
+  background: linear-gradient(90deg, #00897b, #26a69a);
+  animation: fillEnergy 2.4s forwards ease-out;
+}
+
+.fill-carbon {
+  width: 0;
+  background: linear-gradient(90deg, #004d40, #009688);
+  animation: fillCarbon 2.4s forwards ease-out;
+}
+
+.fill-paperless {
+  width: 0;
+  background: linear-gradient(90deg, #2e7d32, #66bb6a);
+  animation: fillPaperless 2.4s forwards ease-out;
+}
+
+.fill-engagement {
+  width: 0;
+  background: linear-gradient(90deg, #006064, #00acc1);
+  animation: fillEngagement 2.4s forwards ease-out;
+}
+
+#impact .impact-story {
+  background-color: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 12px 24px rgba(0, 77, 64, 0.16);
+}
+
+#impact .impact-story ul {
+  list-style: disc;
+  padding-left: 20px;
+  margin-bottom: 0;
+}
+
+@keyframes fillEnergy {
+  to {
+    width: 30%;
+  }
+}
+
+@keyframes fillCarbon {
+  to {
+    width: 85%;
+  }
+}
+
+@keyframes fillPaperless {
+  to {
+    width: 95%;
+  }
+}
+
+@keyframes fillEngagement {
+  to {
+    width: 86%;
+  }
+}
+
+/* -----------------------------------------------------------
+   Toolkit Section
+----------------------------------------------------------- */
+#toolkit .tool-card {
+  background-color: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 10px 24px rgba(0, 77, 64, 0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  color: #004d40;
+}
+
+#toolkit .tool-card i {
+  font-size: 32px;
+  color: #26a69a;
+}
+
+#toolkit .tool-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 30px rgba(0, 77, 64, 0.18);
+}
+
+/* -----------------------------------------------------------
+   FAQ Section
+----------------------------------------------------------- */
+#faq .accordion-button {
+  font-weight: 600;
+  color: #004d40;
+}
+
+#faq .accordion-button:not(.collapsed) {
+  background-color: #d7f5f1;
+  color: #004d40;
+}
+
+#faq .accordion-item {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 18px rgba(0, 77, 64, 0.1);
+  margin-bottom: 12px;
+  border: none;
+}
+
+/* -----------------------------------------------------------
+   Footer
+----------------------------------------------------------- */
+footer {
+  background-color: #004d40;
+  color: white;
+  text-align: center;
+  padding: 25px 0;
+}
+
+footer p {
+  margin-bottom: 5px;
+}
+
+footer a {
+  color: #b2dfdb;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+footer a:hover {
+  color: white;
+}
+
+/* -----------------------------------------------------------
+   Responsive Design
+----------------------------------------------------------- */
+@media (max-width: 768px) {
+  .hero-section {
+    padding: 100px 15px;
+  }
+
+  .hero-section h1 {
+    font-size: 2rem;
+  }
+
+  .hero-section p {
+    font-size: 1rem;
+  }
+
+  .hero-subtext {
+    font-size: 0.95rem;
+  }
+
+  #services .logo-icon {
+    font-size: 50px;
+  }
+
+  #about .logo-icon {
+    font-size: 60px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-section {
+    padding: 80px 10px;
+  }
+
+  .hero-section h1 {
+    font-size: 1.8rem;
+  }
+
+  .hero-section p {
+    font-size: 0.9rem;
+  }
+
+  .hero-subtext {
+    font-size: 0.85rem;
+  }
+
+  #subscribe input[type="email"] {
+    width: 100%;
+  }
+
+  #subscribe form {
+    width: 90%;
+  }
+
+  #toolkit .tool-card,
+  #deliverables .deliverable-card,
+  #impact .impact-story {
+    text-align: left;
+  }
+}
